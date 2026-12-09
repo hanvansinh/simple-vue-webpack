@@ -11,7 +11,7 @@
 import { ref } from 'vue'
 
 const count = ref<number>(0)
-const message = 'Dzot Samkay'
+const message = 'Dzot Samkay 1.0'
 
 const handleAdd = () => count.value++
 const handleDes = () => count.value--
